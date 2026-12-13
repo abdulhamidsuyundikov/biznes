@@ -1,0 +1,358 @@
+```html
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="USTA PRO — O'zbekistondagi ishonchli ustalarni topish va ish e'lonlarini joylashtirish platformasi.">
+    <title>USTA PRO | Ishonchli ustalar platformasi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="#" class="logo">USTA<span>PRO</span></a>
+
+        <nav class="navbar">
+            <a href="#home">Bosh sahifa</a>
+            <a href="#about">Biz haqimizda</a>
+            <a href="#masters">Ustalar</a>
+            <a href="#jobs">Ishlar</a>
+            <a href="#contact">Aloqa</a>
+        </nav>
+
+        <div class="header-buttons">
+            <button class="login-btn" id="loginBtn">Kirish</button>
+            <a href="#register" class="main-btn">Ro'yxatdan o'tish</a>
+        </div>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="top-text">O'ZBEKISTONDAGI ZAMONAVIY USTALAR PLATFORMASI</p>
+
+            <h1>Eng yaxshi ustalar<br>
+                <span>bir joyda.</span>
+            </h1>
+
+            <p class="hero-description">
+                Sizga kerakli mutaxassisni toping, xizmatlardan foydalaning
+                va ishonchli ustalar bilan bog'laning.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#masters" class="main-btn">Ustalarni topish →</a>
+                <a href="#register" class="outline-btn">Usta bo'lish</a>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <h2>1200+</h2>
+                    <p>Ustalar</p>
+                </div>
+                <div>
+                    <h2>3500+</h2>
+                    <p>Mijozlar</p>
+                </div>
+                <div>
+                    <h2>25+</h2>
+                    <p>Hududlar</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1000" alt="Qurilish ustasi ish jarayonida">
+            <div class="floating-card">
+                <span>★ 4.9</span>
+                <p>Ishonchli mutaxassislar</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services section" id="services">
+        <div class="section-heading">
+            <p class="top-text">BIZNING XIZMATLAR</p>
+            <h2>Qanday usta kerak?</h2>
+            <p>O'zingizga kerakli mutaxassisni tanlang.</p>
+        </div>
+
+        <div class="service-grid">
+            <div class="service-card">
+                <span>⚡</span>
+                <h3>Elektrik</h3>
+                <p>Elektr tizimlari va ta'mirlash ishlari.</p>
+            </div>
+
+            <div class="service-card">
+                <span>🔧</span>
+                <h3>Santexnik</h3>
+                <p>Suv quvurlari va sanitariya ishlari.</p>
+            </div>
+
+            <div class="service-card">
+                <span>🧱</span>
+                <h3>Quruvchi</h3>
+                <p>Uy qurish va ta'mirlash xizmatlari.</p>
+            </div>
+
+            <div class="service-card">
+                <span>🎨</span>
+                <h3>Bo'yoqchi</h3>
+                <p>Devorlarni bo'yash va bezatish.</p>
+            </div>
+
+            <div class="service-card">
+                <span>🪚</span>
+                <h3>Duradgor</h3>
+                <p>Mebel va yog'och mahsulotlari.</p>
+            </div>
+
+            <div class="service-card">
+                <span>❄️</span>
+                <h3>Konditsioner ustasi</h3>
+                <p>O'rnatish va ta'mirlash xizmatlari.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=1000" alt="Mutaxassis ish jarayonida">
+        </div>
+
+        <div class="about-content">
+            <p class="top-text">USTA PRO HAQIDA</p>
+            <h2>Usta topish endi<br><span>juda oson.</span></h2>
+            <p>
+                USTA PRO — mijozlar va malakali ustalarni birlashtiruvchi
+                zamonaviy platforma. Biz xizmat topish jarayonini
+                oson, qulay va tushunarli qilishni maqsad qilganmiz.
+            </p>
+
+            <div class="about-item">✓ Ishonchli mutaxassislarni topish</div>
+            <div class="about-item">✓ To'g'ridan-to'g'ri bog'lanish</div>
+            <div class="about-item">✓ Qulay qidiruv va filtrlar</div>
+            <a href="#masters" class="main-btn">Batafsil ko'rish →</a>
+        </div>
+    </section>
+
+    <!-- MASTERS -->
+    <section class="masters section" id="masters">
+        <div class="section-heading">
+            <p class="top-text">MUTAXASSISLAR</p>
+            <h2>Eng yaxshi ustalar</h2>
+            <p>O'zingizga mos mutaxassisni tanlang.</p>
+        </div>
+
+        <div class="search-area">
+            <input type="text" id="searchInput" placeholder="Usta yoki kasb nomini yozing...">
+
+            <select id="categoryFilter">
+                <option value="all">Barcha kasblar</option>
+                <option value="Elektrik">Elektrik</option>
+                <option value="Santexnik">Santexnik</option>
+                <option value="Quruvchi">Quruvchi</option>
+                <option value="Bo'yoqchi">Bo'yoqchi</option>
+            </select>
+
+            <button class="main-btn" id="searchBtn">Qidirish</button>
+        </div>
+
+        <div class="master-grid" id="masterGrid">
+
+            <div class="master-card" data-name="Ali Valiyev" data-category="Elektrik">
+                <img src="https://i.pravatar.cc/300?img=12" alt="Ali Valiyev">
+                <div class="master-info">
+                    <span class="available">● Faol</span>
+                    <h3>Ali Valiyev</h3>
+                    <p>Elektrik</p>
+                    <div class="rating">★★★★★ <span>4.9</span></div>
+                    <p class="location">📍 Toshkent</p>
+                    <button class="contact-btn" data-name="Ali Valiyev">Bog'lanish</button>
+                </div>
+            </div>
+
+            <div class="master-card" data-name="Sardor Karimov" data-category="Santexnik">
+                <img src="https://i.pravatar.cc/300?img=13" alt="Sardor Karimov">
+                <div class="master-info">
+                    <span class="available">● Faol</span>
+                    <h3>Sardor Karimov</h3>
+                    <p>Santexnik</p>
+                    <div class="rating">★★★★★ <span>4.8</span></div>
+                    <p class="location">📍 Samarqand</p>
+                    <button class="contact-btn" data-name="Sardor Karimov">Bog'lanish</button>
+                </div>
+            </div>
+
+            <div class="master-card" data-name="Jasur Akbarov" data-category="Quruvchi">
+                <img src="https://i.pravatar.cc/300?img=14" alt="Jasur Akbarov">
+                <div class="master-info">
+                    <span class="available">● Faol</span>
+                    <h3>Jasur Akbarov</h3>
+                    <p>Quruvchi</p>
+                    <div class="rating">★★★★★ <span>5.0</span></div>
+                    <p class="location">📍 Buxoro</p>
+                    <button class="contact-btn" data-name="Jasur Akbarov">Bog'lanish</button>
+                </div>
+            </div>
+
+            <div class="master-card" data-name="Bekzod Aliyev" data-category="Bo'yoqchi">
+                <img src="https://i.pravatar.cc/300?img=15" alt="Bekzod Aliyev">
+                <div class="master-info">
+                    <span class="available">● Faol</span>
+                    <h3>Bekzod Aliyev</h3>
+                    <p>Bo'yoqchi</p>
+                    <div class="rating">★★★★★ <span>4.7</span></div>
+                    <p class="location">📍 Andijon</p>
+                    <button class="contact-btn" data-name="Bekzod Aliyev">Bog'lanish</button>
+                </div>
+            </div>
+
+        </div>
+
+        <p id="emptyMessage" class="empty-message" hidden>Usta topilmadi.</p>
+    </section>
+
+    <!-- WHY US -->
+    <section class="why-us section">
+        <div class="section-heading">
+            <p class="top-text">USTA PRO AFZALLIKLARI</p>
+            <h2>Nima uchun biz?</h2>
+        </div>
+
+        <div class="why-grid">
+            <div class="why-card">
+                <span>🛡️</span>
+                <h3>Ishonchlilik</h3>
+                <p>Ustalar haqidagi ma'lumotlarni ko'rish imkoniyati.</p>
+            </div>
+
+            <div class="why-card">
+                <span>⚡</span>
+                <h3>Tezkorlik</h3>
+                <p>Kerakli mutaxassisni tez va oson topish.</p>
+            </div>
+
+            <div class="why-card">
+                <span>💬</span>
+                <h3>To'g'ridan-to'g'ri aloqa</h3>
+                <p>Usta bilan bevosita bog'lanish imkoniyati.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- JOBS -->
+    <section class="jobs section" id="jobs">
+        <div class="section-heading">
+            <p class="top-text">ISH E'LONLARI</p>
+            <h2>Yangi ish imkoniyatlari</h2>
+            <p>Ustalar uchun joylashtirilgan ishlar.</p>
+        </div>
+
+        <div class="job-grid" id="jobGrid">
+            <div class="job-card">
+                <span class="job-type">Doimiy ish</span>
+                <h3>Elektrik kerak</h3>
+                <p>Uy elektr tizimini ta'mirlash uchun mutaxassis kerak.</p>
+                <div class="job-bottom">
+                    <span>📍 Toshkent</span>
+                    <span>Kelishiladi</span>
+                </div>
+            </div>
+
+            <div class="job-card">
+                <span class="job-type">Bir martalik</span>
+                <h3>Santexnik kerak</h3>
+                <p>Hammom va oshxona quvurlarini o'rnatish kerak.</p>
+                <div class="job-bottom">
+                    <span>📍 Samarqand</span>
+                    <span>Kelishiladi</span>
+                </div>
+            </div>
+
+            <div class="job-card">
+                <span class="job-type">Doimiy ish</span>
+                <h3>Quruvchi kerak</h3>
+                <p>Yangi qurilish loyihasi uchun tajribali usta kerak.</p>
+                <div class="job-bottom">
+                    <span>📍 Buxoro</span>
+                    <span>Kelishiladi</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REGISTER -->
+    <section class="register section" id="register">
+        <div class="register-content">
+            <p class="top-text">USTA PRO JAMOASIGA QO'SHILING</p>
+            <h2>O'z mahoratingizni<br><span>namoyish eting!</span></h2>
+            <p>Platformamizda ro'yxatdan o'ting va yangi mijozlarni toping.</p>
+            <button class="main-btn" id="registerBtn">Ro'yxatdan o'tish →</button>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+        <div class="section-heading">
+            <p class="top-text">ALOQA</p>
+            <h2>Biz bilan bog'laning</h2>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+            <input type="text" placeholder="Ismingiz" required>
+            <input type="email" placeholder="Email manzilingiz" required>
+            <textarea placeholder="Xabaringiz..." required></textarea>
+            <button type="submit" class="main-btn">Xabar yuborish</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="#" class="logo">USTA<span>PRO</span></a>
+        <p>Usta topishning yangi va qulay usuli.</p>
+
+        <div class="footer-links">
+            <a href="#home">Bosh sahifa</a>
+            <a href="#masters">Ustalar</a>
+            <a href="#jobs">Ishlar</a>
+            <a href="#contact">Aloqa</a>
+        </div>
+
+        <p class="copyright">© 2026 USTA PRO. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+    <!-- MODAL -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal">×</button>
+            <h2 id="modalTitle">Ro'yxatdan o'tish</h2>
+
+            <form id="modalForm">
+                <input type="text" placeholder="Ismingiz" required>
+                <input type="tel" placeholder="Telefon raqamingiz" required>
+
+                <select required>
+                    <option value="">Kim sifatida kirasiz?</option>
+                    <option>Usta</option>
+                    <option>Ish beruvchi</option>
+                </select>
+
+                <button class="main-btn" type="submit">Davom etish</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+```
